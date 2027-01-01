@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(self.webpackChunk_2m2b_docs)?self.webpackChunk_2m2b_docs:self.webpackChunk_2m2b_docs=[]).push([[647],{7121(e,s,r){r.r(s),r.d(s,{default:()=>o});r(6540);var c=r(4164),a=r(7559),u=r(5500),d=r(2831),n=r(1656),l=r(4848);function o(e){return l.jsx(u.e,{className:c.A(a.G.wrapper.docsPages),children:l.jsx(n.A,{children:d.v(e.route.routes)})})}}}]);
